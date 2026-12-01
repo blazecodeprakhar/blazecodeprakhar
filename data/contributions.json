@@ -1,17 +1,17 @@
 {
   "username": "blazecodeprakhar",
-  "generated_at": "2026-11-30T17:41:08Z",
+  "generated_at": "2026-12-01T17:41:06Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "total_contributions": 1601,
-  "active_days": 226,
+  "total_contributions": 1604,
+  "active_days": 227,
   "avg_per_active_day": 7.1,
   "current_streak": {
-    "length": 5,
+    "length": 6,
     "start": "2026-11-26",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
   "longest_streak": {
     "length": 52,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 265
+      "total": 266
+    },
+    {
+      "month": "2026-12",
+      "total": 2
     }
   ],
   "days": [
@@ -1539,7 +1543,11 @@
     },
     {
       "date": "2026-11-30",
-      "count": 1
+      "count": 2
+    },
+    {
+      "date": "2026-12-01",
+      "count": 2
     }
   ]
 }
